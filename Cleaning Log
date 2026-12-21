@@ -1,0 +1,15 @@
+Items_sold:
+First row as headers
+Corrected column types including 'Price' to currency
+Capitalised each word
+Split column by Delimeter 'GBP'
+Trimmed text on product_name
+Removed duplicates
+
+Orders:
+First row as headers
+Corrected column types including order_date to date with locale UK
+Split column by Delimeter 'T' to separate time from date
+Trimmed text on delivery_region and device_category
+Capitalised each word on delivery_region and device_category
+Removed duplicates
